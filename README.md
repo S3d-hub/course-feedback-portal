@@ -41,14 +41,4 @@ app/
   controllers/               Auth, Feedback, Course   (Controller – request handling)
   views/                     PHP templates            (View – HTML output)
 database/schema.sql          tables + demo data
-tests/e2e.ps1                17 automated end-to-end test cases
-docs/                        project plan, test report, Lighthouse report, Git workflow
-```
-
-## Running the tests
-
-With the app running on port 8088 and a freshly imported database:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File tests\e2e.ps1
 ```
