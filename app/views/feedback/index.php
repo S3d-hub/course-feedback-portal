@@ -5,6 +5,7 @@
 
 <form method="get" class="filter">
   <input type="hidden" name="route" value="feedback/index">
+  <label for="course_filter">Course</label>
   <select id="course_filter" name="course_id" onchange="this.form.submit()">
     <option value="">All courses</option>
     <?php foreach ($courses as $c): ?>
@@ -26,7 +27,7 @@
       <th scope="col">Comment</th>
       <?php if ($user['role'] === 'admin'): ?><th scope="col">Student</th><?php endif; ?>
       <th scope="col">Date</th>
-      <th scope="col"></th>
+      <th scope="col"><span class="sr-only">Actions</span></th>
     </tr>
   </thead>
   <tbody>
